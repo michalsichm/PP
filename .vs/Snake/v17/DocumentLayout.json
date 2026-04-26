@@ -1,0 +1,244 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\micha\\source\\repos\\Snake\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{030B3899-5FDE-4730-830E-BE4FB31E4598}|Snake\\Snake.csproj|c:\\users\\micha\\source\\repos\\snake\\snake\\rendering\\consolerenderer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{030B3899-5FDE-4730-830E-BE4FB31E4598}|Snake\\Snake.csproj|solutionrelative:snake\\rendering\\consolerenderer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{030B3899-5FDE-4730-830E-BE4FB31E4598}|Snake\\Snake.csproj|c:\\users\\micha\\source\\repos\\snake\\snake\\rendering\\igamerenderer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{030B3899-5FDE-4730-830E-BE4FB31E4598}|Snake\\Snake.csproj|solutionrelative:snake\\rendering\\igamerenderer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{030B3899-5FDE-4730-830E-BE4FB31E4598}|Snake\\Snake.csproj|c:\\users\\micha\\source\\repos\\snake\\snake\\logic\\snakegame.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{030B3899-5FDE-4730-830E-BE4FB31E4598}|Snake\\Snake.csproj|solutionrelative:snake\\logic\\snakegame.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{030B3899-5FDE-4730-830E-BE4FB31E4598}|Snake\\Snake.csproj|c:\\users\\micha\\source\\repos\\snake\\snake\\logic\\snake.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{030B3899-5FDE-4730-830E-BE4FB31E4598}|Snake\\Snake.csproj|solutionrelative:snake\\logic\\snake.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{030B3899-5FDE-4730-830E-BE4FB31E4598}|Snake\\Snake.csproj|c:\\users\\micha\\source\\repos\\snake\\snake\\logic\\direction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{030B3899-5FDE-4730-830E-BE4FB31E4598}|Snake\\Snake.csproj|solutionrelative:snake\\logic\\direction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{030B3899-5FDE-4730-830E-BE4FB31E4598}|Snake\\Snake.csproj|c:\\users\\micha\\source\\repos\\snake\\snake\\logic\\gamesnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{030B3899-5FDE-4730-830E-BE4FB31E4598}|Snake\\Snake.csproj|solutionrelative:snake\\logic\\gamesnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{030B3899-5FDE-4730-830E-BE4FB31E4598}|Snake\\Snake.csproj|c:\\users\\micha\\source\\repos\\snake\\snake\\logic\\board.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{030B3899-5FDE-4730-830E-BE4FB31E4598}|Snake\\Snake.csproj|solutionrelative:snake\\logic\\board.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{030B3899-5FDE-4730-830E-BE4FB31E4598}|Snake\\Snake.csproj|c:\\users\\micha\\source\\repos\\snake\\snake\\input\\consoleinputsource.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{030B3899-5FDE-4730-830E-BE4FB31E4598}|Snake\\Snake.csproj|solutionrelative:snake\\input\\consoleinputsource.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{030B3899-5FDE-4730-830E-BE4FB31E4598}|Snake\\Snake.csproj|c:\\users\\micha\\source\\repos\\snake\\snake\\hosting\\gameloop.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{030B3899-5FDE-4730-830E-BE4FB31E4598}|Snake\\Snake.csproj|solutionrelative:snake\\hosting\\gameloop.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{030B3899-5FDE-4730-830E-BE4FB31E4598}|Snake\\Snake.csproj|c:\\users\\micha\\source\\repos\\snake\\snake\\input\\iinputsource.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{030B3899-5FDE-4730-830E-BE4FB31E4598}|Snake\\Snake.csproj|solutionrelative:snake\\input\\iinputsource.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{030B3899-5FDE-4730-830E-BE4FB31E4598}|Snake\\Snake.csproj|c:\\users\\micha\\source\\repos\\snake\\snake\\logic\\position.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{030B3899-5FDE-4730-830E-BE4FB31E4598}|Snake\\Snake.csproj|solutionrelative:snake\\logic\\position.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{030B3899-5FDE-4730-830E-BE4FB31E4598}|Snake\\Snake.csproj|c:\\users\\micha\\source\\repos\\snake\\snake\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{030B3899-5FDE-4730-830E-BE4FB31E4598}|Snake\\Snake.csproj|solutionrelative:snake\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 9,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:132:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:133:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:134:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Direction.cs",
+              "DocumentMoniker": "C:\\Users\\micha\\source\\repos\\Snake\\Snake\\Logic\\Direction.cs",
+              "RelativeDocumentMoniker": "Snake\\Logic\\Direction.cs",
+              "ToolTip": "C:\\Users\\micha\\source\\repos\\Snake\\Snake\\Logic\\Direction.cs",
+              "RelativeToolTip": "Snake\\Logic\\Direction.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T18:57:58.167Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "GameSnapshot.cs",
+              "DocumentMoniker": "C:\\Users\\micha\\source\\repos\\Snake\\Snake\\Logic\\GameSnapshot.cs",
+              "RelativeDocumentMoniker": "Snake\\Logic\\GameSnapshot.cs",
+              "ToolTip": "C:\\Users\\micha\\source\\repos\\Snake\\Snake\\Logic\\GameSnapshot.cs",
+              "RelativeToolTip": "Snake\\Logic\\GameSnapshot.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T18:57:51.013Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Snake.cs",
+              "DocumentMoniker": "C:\\Users\\micha\\source\\repos\\Snake\\Snake\\Logic\\Snake.cs",
+              "RelativeDocumentMoniker": "Snake\\Logic\\Snake.cs",
+              "ToolTip": "C:\\Users\\micha\\source\\repos\\Snake\\Snake\\Logic\\Snake.cs",
+              "RelativeToolTip": "Snake\\Logic\\Snake.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAA3wAYAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T18:57:38.895Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "SnakeGame.cs",
+              "DocumentMoniker": "C:\\Users\\micha\\source\\repos\\Snake\\Snake\\Logic\\SnakeGame.cs",
+              "RelativeDocumentMoniker": "Snake\\Logic\\SnakeGame.cs",
+              "ToolTip": "C:\\Users\\micha\\source\\repos\\Snake\\Snake\\Logic\\SnakeGame.cs",
+              "RelativeToolTip": "Snake\\Logic\\SnakeGame.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwA8AAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T18:57:07.864Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ConsoleRenderer.cs",
+              "DocumentMoniker": "C:\\Users\\micha\\source\\repos\\Snake\\Snake\\Rendering\\ConsoleRenderer.cs",
+              "RelativeDocumentMoniker": "Snake\\Rendering\\ConsoleRenderer.cs",
+              "ToolTip": "C:\\Users\\micha\\source\\repos\\Snake\\Snake\\Rendering\\ConsoleRenderer.cs",
+              "RelativeToolTip": "Snake\\Rendering\\ConsoleRenderer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T18:51:49.477Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "IGameRenderer.cs",
+              "DocumentMoniker": "C:\\Users\\micha\\source\\repos\\Snake\\Snake\\Rendering\\IGameRenderer.cs",
+              "RelativeDocumentMoniker": "Snake\\Rendering\\IGameRenderer.cs",
+              "ToolTip": "C:\\Users\\micha\\source\\repos\\Snake\\Snake\\Rendering\\IGameRenderer.cs",
+              "RelativeToolTip": "Snake\\Rendering\\IGameRenderer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAQAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T18:52:49.902Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Board.cs",
+              "DocumentMoniker": "C:\\Users\\micha\\source\\repos\\Snake\\Snake\\Logic\\Board.cs",
+              "RelativeDocumentMoniker": "Snake\\Logic\\Board.cs",
+              "ToolTip": "C:\\Users\\micha\\source\\repos\\Snake\\Snake\\Logic\\Board.cs",
+              "RelativeToolTip": "Snake\\Logic\\Board.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAYwAUAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T18:58:15.602Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ConsoleInputSource.cs",
+              "DocumentMoniker": "C:\\Users\\micha\\source\\repos\\Snake\\Snake\\Input\\ConsoleInputSource.cs",
+              "RelativeDocumentMoniker": "Snake\\Input\\ConsoleInputSource.cs",
+              "ToolTip": "C:\\Users\\micha\\source\\repos\\Snake\\Snake\\Input\\ConsoleInputSource.cs",
+              "RelativeToolTip": "Snake\\Input\\ConsoleInputSource.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAwAYAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T18:58:57.908Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "GameLoop.cs",
+              "DocumentMoniker": "C:\\Users\\micha\\source\\repos\\Snake\\Snake\\Hosting\\GameLoop.cs",
+              "RelativeDocumentMoniker": "Snake\\Hosting\\GameLoop.cs",
+              "ToolTip": "C:\\Users\\micha\\source\\repos\\Snake\\Snake\\Hosting\\GameLoop.cs",
+              "RelativeToolTip": "Snake\\Hosting\\GameLoop.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACkAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T18:52:55.122Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "IInputSource.cs",
+              "DocumentMoniker": "C:\\Users\\micha\\source\\repos\\Snake\\Snake\\Input\\IInputSource.cs",
+              "RelativeDocumentMoniker": "Snake\\Input\\IInputSource.cs",
+              "ToolTip": "C:\\Users\\micha\\source\\repos\\Snake\\Snake\\Input\\IInputSource.cs",
+              "RelativeToolTip": "Snake\\Input\\IInputSource.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAD4vwYAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T18:58:54.607Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Position.cs",
+              "DocumentMoniker": "C:\\Users\\micha\\source\\repos\\Snake\\Snake\\Logic\\Position.cs",
+              "RelativeDocumentMoniker": "Snake\\Logic\\Position.cs",
+              "ToolTip": "C:\\Users\\micha\\source\\repos\\Snake\\Snake\\Logic\\Position.cs",
+              "RelativeToolTip": "Snake\\Logic\\Position.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T18:57:44.389Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\micha\\source\\repos\\Snake\\Snake\\Program.cs",
+              "RelativeDocumentMoniker": "Snake\\Program.cs",
+              "ToolTip": "C:\\Users\\micha\\source\\repos\\Snake\\Snake\\Program.cs",
+              "RelativeToolTip": "Snake\\Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAoAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-20T20:41:15.885Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
